@@ -1,5 +1,47 @@
 [
   {
+    "company": "Odoo",
+    "tier": "ok",
+    "link": "https://www.odoo.com/r/zbNF",
+    "note": "Odoo | Software Developer (Python / JavaScript) | Grand-Rosi\u00e8re (near Brussels), Belgium | Hybrid, 3 days/week in office | Full-time | \u20ac10k signing bonus Odoo is an open-source suite of business apps (CRM, accounting, inventory, payroll...) used by millions. I'm on the Belgian payroll team: Python, "
+  },
+  {
+    "company": "Prophet Town LLC",
+    "tier": "strong",
+    "link": "https://forms.gle/uyihGNVmXpFSDB1u7",
+    "note": "Prophet Town LLC | Various Software Engineering Roles | US \u2013 Remote and Hybrid | English fluency required | Full-time | $140K-$264K annual total comp (multiple) We are a people-first, boutique tech agency creating on-demand teams and software solutions for long-standing clients. These clients trust "
+  },
+  {
+    "company": "1. Visual search at Microsoft",
+    "tier": "strong",
+    "link": "",
+    "note": "1. Visual search at Microsoft What it did: I trained an image multi-labeling model and shipped it into production visual search. I built the training pipeline in Python (Pandas, scikit-learn, Keras, PyTorch), deployed the model behind a versioned REST API, and held inference at about 10 ms per reque"
+  },
+  {
+    "company": "Clio",
+    "tier": "ok",
+    "link": "https://www.culture.clio.com/",
+    "note": "Clio | Remote USA + Canada | https://www.culture.clio.com/ We\u2019re an AI-first leader in legaltech. 400K+ users including entire law societies and state justice systems. 5B USD valuation, 500M+ ARR, 30%+ growth YoY. 700+ engineers across 60+ teams. In 2025 alone, we donated $10M+ across funding tuitio"
+  },
+  {
+    "company": "Location: (+3) But Worldwide \u2014 open to working with companies and clients in any",
+    "tier": "ok",
+    "link": "https://www.plainwork.website/",
+    "note": "Location: (+3) But Worldwide \u2014 open to working with companies and clients in any country. Remote: Yes Availability: Full-time, part-time, freelance, contract, long-term collaboration. Technologies: React, JavaScript, Vite, Node.js, REST APIs, Claude API, OpenAI, Redis, Vercel, GitHub, MapLibre, AI i"
+  },
+  {
+    "company": "Bit Complete",
+    "tier": "ok",
+    "link": "https://hiringloop.net/jobs/bitcomplete/engineering-manager-...",
+    "note": "Bit Complete | Engineering Manager, Senior Backend, Senior Full Stack, Senior Frontend, Intermediate Frontend | REMOTE (Canada) and REMOTE (Brazil) | Full-time | Salaries in CAD, listed per role Bit Complete is a remote software company: about 30 engineers building software for clients, plus our own"
+  },
+  {
+    "company": "Provectus",
+    "tier": "ok",
+    "link": "https://github.com/provectus",
+    "note": "Provectus | Senior Forward Deployed AI Architect (Claude, AWS) | New York, NY; open to NYC metro, NJ, CT, Philadelphia area | HYBRID (2 days/week at our NYC office or client sites) | Full-time | $180k-$250k base + bonus, OTE up to $300k | No visa sponsorship Provectus is an AI/ML consultancy (founde"
+  },
+  {
     "company": "Replying to you even though I wanted to reply to OP (but the reply window is clo",
     "tier": "ok",
     "link": "https://eur-lex.europa.eu/eli/dir/2023/970/oj/eng",
@@ -3316,239 +3358,5 @@
     "tier": "ok",
     "link": "https://longangle.com",
     "note": "Long Angle | Multiple Roles | REMOTE (US) | Full-time | https://longangle.com Long Angle, a peer network for high-net-worth individuals is looking for a Ruby-on-Rails engineer and a frontend engineer (React / React Native). Come work on a wide range of problems in a modern codebase, in a fully remot"
-  },
-  {
-    "company": "Scholarly",
-    "tier": "ok",
-    "link": "https://scholarly.breezy.hr/p/f3bc050f524d-software-engineer",
-    "note": "Scholarly | Software Engineer | Seattle, On-Site | Full-Time | $130k - $160k + equity Scholarly is building the operating system for higher education. Our vision is to build the future system of record for the industry. We are building a software platform that enables our customers to make data-driv"
-  },
-  {
-    "company": "Chronograph",
-    "tier": "ok",
-    "link": "https://grnh.se/1q1yybxf7us",
-    "note": "Chronograph (chronograph.pe) | DevOps Engineer | Full-Time | Remote (US) | $140-160K USD + equity Chronograph was founded to bring next-generation technology to private capital markets. Through our suite of cloud-based analytics and data management solutions, we help many of the world\u2019s largest and "
-  },
-  {
-    "company": "Veritus Agent",
-    "tier": "ok",
-    "link": "https://veritusagent.ai",
-    "note": "Veritus Agent | Founding AI Engineer | San Francisco (Onsite) | Full-time https://veritusagent.ai Veritus Agent is building fully compliant AI agents for regulated industries\u2014starting with financial services. We\u2019re applying voice and language models to deeply human problems, with real-time agent orc"
-  },
-  {
-    "company": "Obsidian Security",
-    "tier": "ok",
-    "link": "https://grnh.se/a646066d8us",
-    "note": "Obsidian Security | Threat Backend Engineer | Newport Beach, Palo Alto, Philadelphia | Onsite or Remote | Full-Time Obsidian Security is at the forefront of SaaS security, dedicated to detecting and mitigating threats effectively. We are hiring for multiple roles. With our advanced threat detection "
-  },
-  {
-    "company": "IVPN",
-    "tier": "ok",
-    "link": "https://www.ivpn.net",
-    "note": "IVPN | System and Network Administrator | Remote (UTC-1 to UTC+3) | Full-time | https://www.ivpn.net IVPN is a privacy-focused consumer VPN service in operation since 2010. We have high ethical standards, regular security audits and a stellar reputation among security and privacy analysts. This year"
-  },
-  {
-    "company": "ChartMogul",
-    "tier": "ok",
-    "link": "https://chartmogul.com",
-    "note": "ChartMogul ( https://chartmogul.com )| Remote | Full-time Since 2014, we have been building the leading Subscription Analytics Platform for growing SaaS businesses and CRM purpose-built for B2B SaaS teams. We're a remote-first company with 65 team members across 23 different countries. Profitable an"
-  },
-  {
-    "company": "Folio",
-    "tier": "ok",
-    "link": "https://folio.co",
-    "note": "Folio | Multiple Roles | REMOTE (US) | Full-time | https://folio.co Hotel procurement is a $400B industry still running on spreadsheets and phone calls. We're bringing world-class search, web automations, and payment infra to this massive but under-technologized space. Folio is a first-of-its-kind m"
-  },
-  {
-    "company": "SpryPoint",
-    "tier": "ok",
-    "link": "https://jobs.lever.co/sprypointservices/38aeefc8-bbed-4938-a...",
-    "note": "SpryPoint | DevOps Engineer | Full-time | REMOTE (Canada) SpryPoint is a high-growth software company transforming the utility industry with modern customer and operational software. We help utility companies meet evolving customer expectations and run operations more efficiently. We're seeking a De"
-  },
-  {
-    "company": "ID.me",
-    "tier": "ok",
-    "link": "https://job-boards.greenhouse.io/idme?departments%5B%5D=4023...",
-    "note": "ID.me | Mountain View, CA or Washington DC (Tysons Corner, VA) | Full-Time | Principal Engineers | Visa Sponsorship available ID.me simplifies how people securely prove and share their identity online. The company empowers people to control their data through a portable and trusted login, which mean"
-  },
-  {
-    "company": "matcha.fm",
-    "tier": "ok",
-    "link": "https://matcha.fm",
-    "note": "matcha.fm | Founding full-stack engineer | Remote (CA/EU/US) | High equity Looking for exceptional candidates with experience building and growing products from scratch that can take ownership of this early days product and take it to the next level. What is Matcha Realtime AI search through 1M+ top"
-  },
-  {
-    "company": "Tonbo IO",
-    "tier": "ok",
-    "link": "https://tonbo.io/careers/product-engineer",
-    "note": "Tonbo IO | Product Engineer | Remote | https://tonbo.io/careers/product-engineer Tonbo IO | Product Engineer | Remote | https://tonbo.io/careers/database-engineer We are a startup founded in the fall of 2023, working on offering \"headless\" real-time data analytics under Postgres. We have released se"
-  },
-  {
-    "company": "SerpApi",
-    "tier": "strong",
-    "link": "https://serpapi.com",
-    "note": "SerpApi | https://serpapi.com | Junior to Senior Fullstack Engineer multiple positions | Customer Success Engineer | Hiring Coordinator | Python/Ruby/PHP/Js/Rust/Cotlin/C#/Crystal/Nim/Elixir Developer Advocate positions | Based in Austin, TX but remote-first structure | Full-time | ONSITE or FULLY R"
-  },
-  {
-    "company": "Boost My School",
-    "tier": "ok",
-    "link": "https://boostmyschool.com/careers#senior-software-engineer",
-    "note": "Boost My School | Senior or Staff Software Engineer | Full-time | Remote, USA only | $147-$185K salary | $16-26K bonus Love building a product that improves a user\u2019s life so much that they can\u2019t help but share it with their peers? Boost My School is on a mission to help schools fund brighter student"
-  },
-  {
-    "company": "Tram Case",
-    "tier": "ok",
-    "link": "https://tramcase.na.teamtailor.com/",
-    "note": "Tram Case | Hiring Head of Engineering and Tech Lead (Los Angeles)and senior Backend, Full Stack & AI Engineers(Remote, LATAM only) | Spanish & English required We\u2019re building AI-powered tools to help law firms work faster, smarter, and with less busywork. Our first module is an AI call center that "
-  },
-  {
-    "company": "AllSpice",
-    "tier": "ok",
-    "link": "https://allspice.io/",
-    "note": "AllSpice | https://allspice.io/ | Boston, MA / SF or Remote/Hybrid | Full time (US timezones) | Sr./Principal/Staff | Golang, Vuejs, Rust At AllSpice, we're building the future of hardware development and collaboration, applying modern software design principles to the hardware industry with revisio"
-  },
-  {
-    "company": "Stellar Science",
-    "tier": "ok",
-    "link": "https://www.stellarscience.com",
-    "note": "Stellar Science | Hybrid (USA) Albuquerque NM, Washington DC (Tysons VA), Dayton OH | Full time, interns/co-ops | U.S. citizenship required | https://www.stellarscience.com (sorry, summer 2025 internships have been filled) Company: We're a small scientific software development company that develops "
-  },
-  {
-    "company": "The career page doesn't have any dev (Ruby on Rails, React, Postgres, AWS) listi",
-    "tier": "ok",
-    "link": "",
-    "note": "The career page doesn't have any dev (Ruby on Rails, React, Postgres, AWS) listing"
-  },
-  {
-    "company": "elide.dev",
-    "tier": "strong",
-    "link": "https://elide.dev",
-    "note": "elide.dev | Multiple Roles | REMOTE OR OFFICE (US) | Full-time & Part-time | Kotlin + Rust Elide, a new runtime built in Kotlin, and which runs JavaScript/TypeScript, Kotlin, Python, WASM, and soon Ruby. https://elide.dev https://github.com/elide-dev/elide We are hiring for Kotlin and Rust. If you l"
-  },
-  {
-    "company": "Small boutique consulting",
-    "tier": "ok",
-    "link": "",
-    "note": "Small boutique consulting | Javascript Developer (Vue experience strongly preferred) | Remote (US) (some est meetings) | part-time/flexible/1099 | ~$50/hr Hi! I work with a small group of developers doing custom software development and consulting for small/medium businesses. This is a great opportu"
-  },
-  {
-    "company": "Scribd",
-    "tier": "ok",
-    "link": "https://tech.scribd.com",
-    "note": "Scribd | Software Engineers | US, Canada | ONSITE or REMOTE Scribd is a reading subscription that gives you access to the best books, audiobooks, documents, slide decks, and more. Our mission is to change how the world reads. We have 2M+ paying subscribers. In 2020 we acquired SlideShare. Last year "
-  },
-  {
-    "company": "Stellar",
-    "tier": "ok",
-    "link": "",
-    "note": "Stellar | Implementation Lead, Software Engineer | Amsterdam, Netherlands, EU | Onsite/Hybrid | Full-time We're building AI voice agents for enterprise contact centers. We focus on remarkably human-like conversations, regulated environments and support for non-English markets (Dutch, German, French,"
-  },
-  {
-    "company": "Costa Security",
-    "tier": "ok",
-    "link": "https://careers.costa.security",
-    "note": "Costa Security | Chicago/Bay Area/Remote (US Time Zones) | Full-Time | Staff/Lead Engineer & Software Engineer | https://careers.costa.security Costa is building Zero-Trust AI infrastructure to help enterprises safely deploy and scale agentic AI. Our product enables enterprises to create powerful AI"
-  },
-  {
-    "company": "trivago",
-    "tier": "ok",
-    "link": "https://www.trivago.com",
-    "note": "trivago | D\u00fcsseldorf, Germany | Onsite/hybrid | Full-time | https://www.trivago.com trivago is a metasearch engine that compares accommodation offers from many booking sites e.g. independent hotels and online travel agencies. - Site Reliability Engineer: Senior SRE for the Observability team. Experi"
-  },
-  {
-    "company": "Archie",
-    "tier": "ok",
-    "link": "https://www.archiehub.com",
-    "note": "Archie ( https://www.archiehub.com ) | Remote (US East Coast + EU) | Full-Time | Equity | Roles: Senior Full-Stack Developer (Ruby on Rails) Hi, my name is Marius and I am the CTO at Archie ( https://www.archiehub.com/ ). Archie is here to make buying a home easier, faster, and more transparent by r"
-  },
-  {
-    "company": "Floryn",
-    "tier": "ok",
-    "link": "https://floryn.com",
-    "note": "Floryn | Software Engineer | Ruby on Rails, React, React Native | On site or partly remote in 's-Hertogenbosch, The Netherlands | \u20ac45.000 - \u20ac90.000 | https://floryn.com As a full-stack software engineer at Floryn, you\u2019re joining us in building a fintech company which provides fast and easy access to"
-  },
-  {
-    "company": "Yardstik",
-    "tier": "ok",
-    "link": "https://yardstik.com/",
-    "note": "Yardstik | Staff Engineer | Minneapolis or San Francisco | Ruby on Rails, React, Postgres, AWS Yardstik is building the platform to reduce workforce risk. We are fast growing, doubling each of the past 3 years. One aspect that will drive continued success is for our Technology organization to contin"
-  },
-  {
-    "company": "Yardstik",
-    "tier": "ok",
-    "link": "https://yardstik.com/",
-    "note": "Yardstik | Staff Engineer | Minneapolis or San Francisco | Ruby on Rails, React, Postgres, AWS Yardstik is building the platform to reduce workforce risk. Yardstik is fast growing, doubling each of the past 3 years. One aspect that will drive that continued success is for our Technology organization"
-  },
-  {
-    "company": "iFOLIO",
-    "tier": "ok",
-    "link": "https://ifolio.cloud/software-engineer-iii",
-    "note": "iFOLIO | Atlanta, GA | ONSITE, possible Remote (US) in EST | Software Engineer III | Full-time We power digital marketing platforms for GE, Equifax, Madison Square Garden, MLB, major universities, and more. Looking for an engineer deep in Laravel (PHP) + Node.js, comfortable with MySQL/Mongo, and ex"
-  },
-  {
-    "company": "OneSignal",
-    "tier": "ok",
-    "link": "https://onesignal.com/careers",
-    "note": "OneSignal | California, New York, Pennsylvania, Texas, Utah, Washington | Onsite or Remote (Within Supported States) | Full Time | https://onesignal.com/careers Tech stack includes Go, Rust, Ruby on Rails, Kafka, Postgres, Redis, InfluxDB, Typescript, React OneSignal is building the best platform fo"
-  },
-  {
-    "company": "Seeq",
-    "tier": "ok",
-    "link": "https://seeq.com",
-    "note": "Seeq | https://seeq.com | Staff Software Engineer (Frontend, Backend) | REMOTE (Some crossover w/ PST required) | Full-time | $140k - $180k + equity. Salary range for US-based; local adjustments for other countries. Seeq creates cutting-edge data analytics software for industrial process data, servi"
-  },
-  {
-    "company": "FusionAuth",
-    "tier": "ok",
-    "link": "https://fusionauth.io/careers/",
-    "note": "FusionAuth | Senior Application Security Engineer | Denver, CO, USA ONSITE 140k-200k Our mission is to make authentication and authorization simple and secure for every developer building web and mobile applications. We want devs to stop worrying about auth and focus on building something awesome. T"
-  },
-  {
-    "company": "ROCKSTAR GAMES",
-    "tier": "ok",
-    "link": "https://grnh.se/01daf4583us",
-    "note": "ROCKSTAR GAMES | NYC-San Diego-New England| FULL-TIME | .NET SOFTWARE ENGINEERS | Existing Visa Transfers Welcome A career at Rockstar Games is about being part of a team working on some of the most creatively rewarding and ambitious projects to be found in any entertainment medium. You would be wel"
-  },
-  {
-    "company": "Perpay",
-    "tier": "ok",
-    "link": "https://perpay.com/careers#open-roles",
-    "note": "Perpay | Senior Full Stack/Backend Engineer + Engineering Manager | Onsite in Philadelphia, Full-Time Perpay is building financial products backed by users' paycheck direct deposit. We believe everyone deserves a chance to improve their financial future, and we\u2019re dedicated to building simple and in"
-  },
-  {
-    "company": "MixRank",
-    "tier": "ok",
-    "link": "https://www.ycombinator.com/companies/mixrank/jobs/Fnwsojk-j...",
-    "note": "MixRank (YC S11) | Software Engineers | 100% REMOTE (Global) | Full-Time MixRank processes petabytes of data every month from web crawling. We have hundreds of customers using our data products including Google, Amazon, Facebook, Intel, and Adobe, across industries including Finance, Recruiting, Sal"
-  },
-  {
-    "company": "Respondology",
-    "tier": "strong",
-    "link": "https://respondology.com/",
-    "note": "Respondology | REMOTE (US Based only) | Senior Backend Engineer | Full-time | https://respondology.com/ Respondology is working on a social media comment activation platform, building tools to automatically hide spam, abuse, and hate comments, understand audiences, and respond to users using GenAI/L"
-  },
-  {
-    "company": "Slides With Friends",
-    "tier": "ok",
-    "link": "https://slideswith.com",
-    "note": "Slides With Friends | Software Engineer: Front-end/full-stack | REMOTE within USA, Canada, Latin America, Europe | Javascript/Vue.js | Full-time contract (4-6 months) | https://slideswith.com We're building a platform for live group teaching, training, and team building (think interactive slide deck"
-  },
-  {
-    "company": "CLEAR",
-    "tier": "ok",
-    "link": "https://www.clearme.com/",
-    "note": "CLEAR | Frontend, Fullstack, & Java Backend Engineers (all levels), iOS + Android Engineers | NYC Onsite (5 days in-office w/ free catered lunch daily) | https://www.clearme.com/ CLEAR's mission is to strengthen security and create frictionless experiences. With over 30 million members and a growing"
-  },
-  {
-    "company": "Coveo",
-    "tier": "ok",
-    "link": "https://grnh.se/b972644a2us",
-    "note": "Coveo | Senior Fullstack Developer | Canada | Full-time | Hybrid/Remote At Coveo, we build AI-powered systems that bring hyper-personalization to every enterprise experience \u2014 whether it's e-commerce, customer service, or internal workplace tools. Our platform unifies relevance across the stack, hel"
-  },
-  {
-    "company": "Snout  https://www.snoutplans.com/",
-    "tier": "ok",
-    "link": "https://www.snoutplans.com/",
-    "note": "Snout https://www.snoutplans.com/ | Principal Software Engineer | Remote US | Full Time Join us at Snout on our mission to ensure no one ever has to make a health decision for their pet based on the cash in their bank account. Snout plans pay for 100% of routine veterinary care, unlimited visits, an"
   }
 ]
