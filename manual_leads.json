@@ -2,6 +2,54 @@
   {
     "company": "Odoo",
     "tier": "ok",
+    "link": "https://www.odoo.com/r/hgt",
+    "note": "Odoo | Software Developer (Python / JavaScript) | Grand-Rosi\u00e8re (near Brussels), Belgium | Hybrid | EU and non-EU candidates, juniors welcome Visa sponsorship, flight and first month's rent paid, \u20ac10k welcome bonus. English only, no degree required. - Permanent contract, flexible hours, 2 days/week "
+  },
+  {
+    "company": "Opendoor",
+    "tier": "strong",
+    "link": "https://ats.rippling.com/opendoor/jobs/9bc276c6-f2c0-4775-98...",
+    "note": "Opendoor | Software Engineer (all levels) | Miami, FL; Toronto, CA; or Poland | ONSITE | Full-time Opendoor buys and resells homes. We hire into a single R&D org. You interview for Opendoor, not a specific team and then we help match you to where you'll have the most impact (Title & Escrow, Develope"
+  },
+  {
+    "company": "Scripbox",
+    "tier": "ok",
+    "link": "https://scripbox.com",
+    "note": "Scripbox | Software Engineer (Backend) | Bangalore, India | ONSITE | Full-time Scripbox ( https://scripbox.com ) is a digital wealth management company based in India. We are a small engineering team looking for a backend developer with 3\u20136 years of experience. We primarily use Elixir, with some of "
+  },
+  {
+    "company": "Artificial Analysis",
+    "tier": "ok",
+    "link": "https://artificialanalysis.ai",
+    "note": "Artificial Analysis | https://artificialanalysis.ai | Full Stack Engineer, ML Engineer, Member of Technical Staff | Onsite in San Francisco or Melbourne, Australia | Competitive Salary + Equity Artificial Analysis is an independent AI benchmarking and insights provider. Our benchmarks help engineers"
+  },
+  {
+    "company": "Stellar Science",
+    "tier": "ok",
+    "link": "https://www.stellarscience.com",
+    "note": "Stellar Science | Hybrid (USA) Albuquerque NM, Washington DC (Tysons VA), Dayton OH | Full time, interns/co-ops | U.S. citizenship required | https://www.stellarscience.com Company : We're a small scientific software development company that develops custom scientific and engineering analysis applic"
+  },
+  {
+    "company": "AREO",
+    "tier": "ok",
+    "link": "https://goareo.com/",
+    "note": "AREO | Remote (EU) and On-Site in Bremen, Germany | Full-Time | Equity | Roles: Engineering Manager (Ruby on Rails), Robotics Engineer My name is Marius, and I am the CTO at AREO ( https://goareo.com/ ) AREO, founded in January 2023 by a team with 20+ years of combined experience in retail and start"
+  },
+  {
+    "company": "Perry Street Software",
+    "tier": "ok",
+    "link": "https://www.perrystreet.com/careers",
+    "note": "Perry Street Software | Senior Ruby Developer; Senior Mobile Developer | Remote (EU/LatAm/US) | Full-time | https://www.perrystreet.com/careers Perry Street Software publishes SCRUFF, Jack'd and Growlr, three of the world's largest LGBTQ+ dating apps on iOS and Android. Our brands have reached more "
+  },
+  {
+    "company": "Relevant Healthcare",
+    "tier": "ok",
+    "link": "https://relevant.healthcare/jobs/",
+    "note": "Relevant Healthcare | Lead Engineer | Remote (US/Canada only) | Full-time Relevant builds a data platform that helps safety-net healthcare providers deliver better care using data from their electronic health records. Our customers are non-profit clinics called Community Health Centers. You can read"
+  },
+  {
+    "company": "Odoo",
+    "tier": "ok",
     "link": "https://www.odoo.com/r/zbNF",
     "note": "Odoo | Software Developer (Python / JavaScript) | Grand-Rosi\u00e8re (near Brussels), Belgium | Hybrid, 3 days/week in office | Full-time | \u20ac10k signing bonus Odoo is an open-source suite of business apps (CRM, accounting, inventory, payroll...) used by millions. I'm on the Belgian payroll team: Python, "
   },
@@ -22,12 +70,6 @@
     "tier": "ok",
     "link": "https://www.culture.clio.com/",
     "note": "Clio | Remote USA + Canada | https://www.culture.clio.com/ We\u2019re an AI-first leader in legaltech. 400K+ users including entire law societies and state justice systems. 5B USD valuation, 500M+ ARR, 30%+ growth YoY. 700+ engineers across 60+ teams. In 2025 alone, we donated $10M+ across funding tuitio"
-  },
-  {
-    "company": "Location: (+3) But Worldwide \u2014 open to working with companies and clients in any",
-    "tier": "ok",
-    "link": "https://www.plainwork.website/",
-    "note": "Location: (+3) But Worldwide \u2014 open to working with companies and clients in any country. Remote: Yes Availability: Full-time, part-time, freelance, contract, long-term collaboration. Technologies: React, JavaScript, Vite, Node.js, REST APIs, Claude API, OpenAI, Redis, Vercel, GitHub, MapLibre, AI i"
   },
   {
     "company": "Bit Complete",
@@ -1234,12 +1276,6 @@
     "tier": "strong",
     "link": "https://jobs.ashbyhq.com/curie/cea56a9a-d238-4101-a56c-f94a4...",
     "note": "Curie | AI Engineer | Hybrid (Chicago), Remote (San Francisco) | Full-time Curie is a telehealth platform combining clinical expertise with AI to deliver personalized, accessible care \u2014 intelligent intake, treatment matching, and AI-powered tools for clinicians. Team includes ex-founders, clinicians"
-  },
-  {
-    "company": "Deducta",
-    "tier": "ok",
-    "link": "https://apply.workable.com/deducta/j/51567707C5/",
-    "note": "Deducta | Senior Backend Engineer | London, UK (Hybrid) | deducta.com Company: We\u2019re a data intelligence platform for global enterprises. We are well funded, growing fast, and actively solving the most pressing data challenges for some of the largest and most recognizable companies in the world. Rol"
   },
   {
     "company": "Results Generation",
