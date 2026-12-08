@@ -1,5 +1,11 @@
 [
   {
+    "company": "(see note)",
+    "tier": "ok",
+    "link": "https://directorofcoders.business",
+    "note": "Coders Collective [doc.] - Remote (US/EU) - Contract We match vetted senior coders with teams that need to ship: Python, TypeScript/React, PHP, Go, DevOps, AI automation. Direct contact, no KYC, 72h replacement, 30-day guarantee. For clients: https://directorofcoders.business For coders: https://t.m"
+  },
+  {
     "company": "Braid Technologies",
     "tier": "ok",
     "link": "https://www.braidfi.com",
@@ -33,7 +39,7 @@
     "company": "Odoo",
     "tier": "ok",
     "link": "https://www.odoo.com/r/hgt",
-    "note": "Odoo | Software Developer (Python / JavaScript) | Grand-Rosi\u00e8re (near Brussels), Belgium | Hybrid | EU and non-EU candidates, juniors welcome Visa sponsorship, flight and first month's rent paid, \u20ac10k welcome bonus. English only, no degree required. - Permanent contract, flexible hours, 2 days/week "
+    "note": "Odoo | Software Developer (Python / JavaScript) | Grand-Rosi\u00e8re (near Brussels), Belgium | Hybrid, juniors welcome Right to work in Belgium required (no visa sponsorship). English only, no degree required. - Relocation: Flight and first month's rent paid, \u20ac10k welcome bonus. - Permanent contract, fl"
   },
   {
     "company": "Opendoor",
@@ -76,12 +82,6 @@
     "tier": "ok",
     "link": "https://relevant.healthcare/jobs/",
     "note": "Relevant Healthcare | Lead Engineer | Remote (US/Canada only) | Full-time Relevant builds a data platform that helps safety-net healthcare providers deliver better care using data from their electronic health records. Our customers are non-profit clinics called Community Health Centers. You can read"
-  },
-  {
-    "company": "Odoo",
-    "tier": "ok",
-    "link": "https://www.odoo.com/r/zbNF",
-    "note": "Odoo | Software Developer (Python / JavaScript) | Grand-Rosi\u00e8re (near Brussels), Belgium | Hybrid, 3 days/week in office | Full-time | \u20ac10k signing bonus Odoo is an open-source suite of business apps (CRM, accounting, inventory, payroll...) used by millions. I'm on the Belgian payroll team: Python, "
   },
   {
     "company": "Prophet Town LLC",
