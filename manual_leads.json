@@ -1,5 +1,11 @@
 [
   {
+    "company": "Hi Team,",
+    "tier": "ok",
+    "link": "https://github.com/johnmuniz",
+    "note": "Hi Team, I am excited to apply for this position. With 15+ years of experience, I bring strong expertise in C#, Python, .NET, React, TypeScript, JavaScript, REST APIs, SQL, and cloud-based application development. I also have experience with microservices, Docker, Kubernetes, CI/CD, automated testin"
+  },
+  {
     "company": "Exponent",
     "tier": "ok",
     "link": "https://exponentfi.com/careers",
